@@ -1,1 +1,27 @@
-# analise-exportacoes-santos
+# Análise de Exportações do Porto de Santos
+
+## Pergunta central
+No Porto de Santos, entre 2015 e 2025, a variação do valor exportado dos
+principais produtos foi explicada mais por mudanças de preço ou de quantidade?
+
+## Escopo
+- Fonte: Comex Stat (MDIC), base bruta de exportações
+- Porto: Santos, URF 0817800 (a URF 0810600 não apresentou registros de exportação)
+- Período: 2015 a 2025 (anos fechados; 2026 fica de fora por estar incompleto)
+- Produtos: 10 maiores por valor FOB em 2025
+- Métricas: valor FOB (US$), peso líquido (kg) e preço médio por kg (FOB ÷ kg)
+
+## Perguntas de apoio
+1. Como evoluíram valor, volume e preço por kg ao longo dos anos?
+2. Quais produtos têm preço mais estável e quais oscilam mais?
+3. Em cada produto, a variação do valor veio de preço ou de quantidade?
+4. Há anos em que preço e quantidade foram em direções opostas?
+5. Existe um padrão por tipo de produto?
+
+## Limitações conhecidas
+- O FOB está em dólares correntes, sem ajuste de inflação
+- A URF é um indicador do porto, não necessariamente o porto de embarque
+- A análise mostra o que mudou, não prova a causa
+
+## Status
+Em andamento.
