@@ -22,6 +22,7 @@ principais produtos foi explicada mais por mudanças de preço ou de quantidade?
 - O FOB está em dólares correntes, sem ajuste de inflação
 - A URF é um indicador do porto, não necessariamente o porto de embarque
 - A análise mostra o que mudou, não prova a causa
+- Linhas com peso líquido igual a zero (cerca de 5% das linhas de Santos em 2025, 0,0014% do valor FOB) foram mantidas. O preço médio por kg é calculado de forma agregada (soma do FOB ÷ soma do kg), sem divisão linha a linha.
 
 ## Status
 Em andamento.
