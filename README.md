@@ -23,6 +23,7 @@ principais produtos foi explicada mais por mudanças de preço ou de quantidade?
 - A URF é um indicador do porto, não necessariamente o porto de embarque
 - A análise mostra o que mudou, não prova a causa
 - Linhas com peso líquido igual a zero (cerca de 5% das linhas de Santos em 2025, 0,0014% do valor FOB) foram mantidas. O preço médio por kg é calculado de forma agregada (soma do FOB ÷ soma do kg), sem divisão linha a linha.
+- A URF 0810600 (Santos) teve poucas linhas de exportação entre 2015 e 2018 e nenhuma a partir de 2019. Ela foi excluída por representar menos de 0,002% do valor FOB em cada ano. Todos os totais anuais da URF 0817800 foram conferidos com a consulta do site do Comex Stat e coincidem exatamente.
 
 ## Status
 Em andamento.
